@@ -10,9 +10,7 @@ export default function NotFound() {
         </h1>
         
         {/* Label Background */}
-        <div className="bg-blue-600 text-white px-2 text-sm rounded rotate-12 absolute shadow-sm">
-          Page Not Found
-        </div>
+        
 
         {/* Pesan Error */}
         <h2 className="mt-8 text-2xl md:text-3xl font-bold text-gray-800">

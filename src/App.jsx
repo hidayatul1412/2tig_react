@@ -6,6 +6,9 @@ import Customers from "./pages/Customers";
 import NotFound from "./pages/NotFound";
 import { Route, Routes } from "react-router-dom";
 import "./assets/tailwind.css";
+import Products from "./pages/Product";
+import ProductDetail from "./pages/ProductDetail"
+import Daisyui from "./pages/Daisyui";
 
 function App() {
   return (
@@ -19,7 +22,10 @@ function App() {
             <Route path="/" element={<Dashboard />} />
             <Route path="/orders" element={<Orders />} />
             <Route path="/customers" element={<Customers />} />
-          </Routes>
+            <Route path="products" element={<Products/>}/>
+            <Route path="/products/:id" element={<ProductDetail />} /> 
+            <Route path="/daisyui" element={<Daisyui />} />
+         </Routes>
         </div>
       </div>
     </div>
